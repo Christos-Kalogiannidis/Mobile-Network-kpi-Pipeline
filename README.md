@@ -100,3 +100,8 @@ py run_pipeline.py
 
 - **Γιατί Z-score χωρίς `is_anomaly`:** Αποφεύγει τη διαρροή ετικετών (data leakage) κατά την ανίχνευση και κρατά το `is_anomaly` αποκλειστικά για αξιολόγηση.
 - **Επόμενες επεκτάσεις:** Σύγκριση με Isolation Forest ή κυλιόμενα baselines, πολυήμερη εποχικότητα (καθημερινές vs. Σαββατοκύριακο), CLI arguments (`argparse`) και unit tests για `validate_config()` / `diagnose_row()`.
+
+## License / Copyright
+Copyright (c) 2026 ChristosKalogiannis. All rights reserved.
+This repository is publicly viewable for portfolio purposes only.
+No part of this code may be copied, modified, or redistributed without explicit written permission.
