@@ -102,6 +102,6 @@ py run_pipeline.py
 - **Επόμενες επεκτάσεις:** Σύγκριση με Isolation Forest ή κυλιόμενα baselines, πολυήμερη εποχικότητα (καθημερινές vs. Σαββατοκύριακο), CLI arguments (`argparse`) και unit tests για `validate_config()` / `diagnose_row()`.
 
 ## License / Copyright
-Copyright (c) 2026 ChristosKalogiannis. All rights reserved.
+Copyright (c) 2026 Christos Kalogiannidis. All rights reserved.
 This repository is publicly viewable for portfolio purposes only.
 No part of this code may be copied, modified, or redistributed without explicit written permission.
