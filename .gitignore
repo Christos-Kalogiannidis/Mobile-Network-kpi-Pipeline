@@ -1,0 +1,20 @@
+# Byte-compiled / cache αρχεία Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Τοπικά αρχεία / παλιά drafts εκτός repo
+archive/
+
+# Παραδοτέα τοπικής εκτέλεσης στο root (τα στατικά δείγματα μένουν στο examples/)
+/cell_metrics.csv
+/cell_kpis_overview.png
+
+# Συστήματα / editors
+.DS_Store
+Thumbs.db
